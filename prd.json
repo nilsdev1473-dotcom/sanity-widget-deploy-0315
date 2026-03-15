@@ -1,0 +1,30 @@
+{
+  "name": "sanity-widget-deploy-0315",
+  "description": "A tiny single-page Next.js app with one number input, one doubled-value output, and a reset button.",
+  "stories": [
+    {
+      "id": 1,
+      "title": "Number input field",
+      "description": "User can type a number into a styled input field",
+      "status": "pending"
+    },
+    {
+      "id": 2,
+      "title": "Doubled output display",
+      "description": "The doubled value of the input is displayed in real-time",
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "title": "Reset button",
+      "description": "A reset button clears the input back to 0 or empty",
+      "status": "pending"
+    },
+    {
+      "id": 4,
+      "title": "Clean light design",
+      "description": "Warm white background, premium typography, polished layout",
+      "status": "pending"
+    }
+  ]
+}
